@@ -1,0 +1,32 @@
+.title{
+    text-align: center;
+}
+
+.img-container{
+    text-align: center;
+}
+
+img {
+    width: 300px !important;
+    height: 300px !important;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review{
+    text-align: center;
+}
+
+.random-btn{
+    margin: 10px;
+}
+
+.prev-btn{
+    margin: 5px;
+    border-radius: 50px;
+}
+
+.next-btn{
+    margin: 5px;
+    border-radius: 50px;
+}
