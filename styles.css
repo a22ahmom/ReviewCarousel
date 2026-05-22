@@ -24,9 +24,56 @@ img {
 .prev-btn{
     margin: 5px;
     border-radius: 50px;
+    cursor: pointer;
+    background-color: tomato;
+    color: black;
+    font-size: 17px;    
+}
+
+.prev-btn:active{
+    transform: translateY(2px);
+    transition: 1ms;
 }
 
 .next-btn{
     margin: 5px;
     border-radius: 50px;
+    cursor: pointer;
+    background-color: tomato;
+    color: black;
+    font-size: 17px;
+}
+
+.next-btn:active{
+    transform: translateY(2px);
+    transition: 1ms;
+}
+
+.random-btn{
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 20px;
+    color: black;
+    background-color: tomato;
+}
+
+.random-btn:active{
+    transform: translateY(2px);
+    transition: 1ms;
+}
+
+h2{
+    font-family: Times New Roman;
+}
+
+#author{
+    font-family: Verdana;
+}
+
+#job{
+    font-family: Georgia;
+}
+
+#info{
+    font-family: cursive;
 }
