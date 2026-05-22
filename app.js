@@ -50,7 +50,7 @@ const randomBtn = document.querySelector('.random-btn');
 let currentItem = 0;
 
 // load initial item
-window.addEventListener('DOMContentLoaded', function(e){
+window.addEventListener('DOMContentLoaded', function(){
     showPerson(currentItem);
 });
 

@@ -2,15 +2,21 @@
     text-align: center;
 }
 
+body{
+    background-color: azure;
+}
+
 .img-container{
     text-align: center;
 }
 
 img {
-    width: 300px !important;
-    height: 300px !important;
+    width: 125px !important;
+    height: 125px !important;
     border-radius: 50%;
     object-fit: cover;
+    position: relative;
+    top: 20px;
 }
 
 .review{
@@ -27,7 +33,7 @@ img {
     cursor: pointer;
     background-color: tomato;
     color: black;
-    font-size: 17px;    
+    font-size: 17px;
 }
 
 .prev-btn:active{
@@ -64,6 +70,10 @@ img {
 
 h2{
     font-family: Times New Roman;
+    text-align: center;
+    position: relative;
+    top: 60px;
+    font-size: 40px;
 }
 
 #author{
@@ -76,4 +86,22 @@ h2{
 
 #info{
     font-family: cursive;
+    width: 95%;
+    position: relative;
+    left: 15px;
+}
+
+main{
+    height: 80%;
+    width: 50%;
+    background-color: cadetblue;
+    margin-left: 25%;
+    margin-top: 6%;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    border-radius: 20px;
+}
+
+h4{
+    position: relative;
+    top: 5px;
 }
